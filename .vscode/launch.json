@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/Zhuang/Documents/My Stuff/数学建模资料/自主编程实验",
-      "program": "c:/Users/Zhuang/Documents/My Stuff/数学建模资料/自主编程实验/build/Debug/outDebug",
+      "cwd": "d:/Coding/数学建模资料/自主编程实验",
+      "program": "d:/Coding/数学建模资料/自主编程实验/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
